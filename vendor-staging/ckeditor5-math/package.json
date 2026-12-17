@@ -18,7 +18,7 @@
     "typescript": "5.9.3",
     "esbuild": "0.28.2",
     "@playwright/test": "1.64.1",
-    "vite": "8.3.5",
+    "vite": "8.3.7",
     "katex": "0.19.1"
   },
   "engines": {
